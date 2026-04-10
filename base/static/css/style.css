@@ -1,0 +1,148 @@
+/* ==========================================================================
+   VARIÁVEIS DE AMBIENTE (Paleta de Cores e Padrões)
+   ========================================================================== */
+:root {
+    --primary-color: #2c3e50;    /* Azul escuro (Navbar e rodapé) */
+    --secondary-color: #18bc9c;  /* Verde água (Botões e destaques) */
+    --accent-color: #e74c3c;     /* Vermelho (Alertas, badges de carrinho) */
+    --background-color: #f8f9fa; /* Cinza bem claro (Fundo do site) */
+    --text-color: #333333;       /* Cinza escuro (Texto principal) */
+    --border-color: #e0e0e0;     /* Cinza claro (Bordas e divisores) */
+    --white: #ffffff;
+    --max-width: 1200px;
+}
+
+/* ==========================================================================
+   RESET E ESTILOS GERAIS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Garante que o footer fique sempre embaixo */
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   HEADER & NAVBAR
+   ========================================================================== */
+.navbar {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--white);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.8);
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+}
+
+.cart-count {
+    background-color: var(--accent-color);
+    color: var(--white);
+    font-size: 0.8rem;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   CONTEÚDO PRINCIPAL (Main)
+   ========================================================================== */
+.main-content {
+    flex: 1; /* Ocupa o espaço restante entre header e footer */
+    padding: 40px 0;
+}
+
+/* ==========================================================================
+   SISTEMA DE MENSAGENS (Django Alerts)
+   ========================================================================== */
+.messages {
+    margin-bottom: 20px;
+}
+
+.alert {
+    padding: 12px 20px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.footer {
+    background-color: var(--primary-color);
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    font-size: 0.9rem;
+    border-top: 4px solid var(--secondary-color);
+}
